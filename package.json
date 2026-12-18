@@ -1,0 +1,27 @@
+{
+  "name": "skills-write-javascript-actions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yadhunandhitha08-ui/skills-write-javascript-actions.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yadhunandhitha08-ui/skills-write-javascript-actions/issues"
+  },
+  "homepage": "https://github.com/yadhunandhitha08-ui/skills-write-javascript-actions#readme",
+  "type": "module",
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@vercel/ncc": "^0.45.1",
+    "request": "^2.88.2",
+    "request-promise": "^4.2.6"
+  }
+}
